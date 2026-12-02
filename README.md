@@ -68,7 +68,14 @@ Three configurations of the coupling variable are compared:
 ---
  
 ## 4. Reproducing the results
- 
+
+Clone the repository:
+
+```bash
+git clone https://github.com/meriem-khe/PhD-Surrogate-based-pipeline-for-two-scale-system-simulation-with-propagating-error-analysis.git
+cd PhD-Surrogate-based-pipeline-for-two-scale-system-simulation-with-propagating-error-analysis
+```
+
 ### Option A: reproduce the paper results from the provided data (recommended)
  
 No FEM installation is needed, since the simulation outputs and noise realizations are included.
@@ -83,93 +90,38 @@ This regenerates `coupled_metrics_by_lead.csv`, `coupled_timings.csv`, the figur
 1. **Simulate**: run `Numerical_simulation/micro_macro.py`. It writes the CSV results to `macro_data.csv` and `micro_sliding.csv`. Details of the model are in `documentation/Macro_Micro models.pdf`.
 3. **Generate the noise realizations and train the surrogates**, one stage at a time, for each training fraction (30, 50, 70 %): macro -> bridge -> micro. Notebooks/scripts: `[Macro_execution/...]`, `[Bridge/...]`, `[Micro_execution/...]`. The noise generation protocol is done inside the training notebooks for each training and testing fraction just after the split.
 4. **Run the full chain** and evaluate it with the notebook in the `pipeline/` folder.
+   
 ### Main settings
  
 | Setting | Value |
 |---|---|
 | Simulated (training) fractions | 30, 50, 70 % (chronological split) |
 | Episode length | 12 micro steps = 1 min |
-| Test realizations | 30 (3 noise levels x 10 replicates) |
+| Noise realizations | 30 (3 noise levels x 10 replicates) |
 | Micro models | Persistence, Linear Regression, linear SVR |
 | Re-anchoring | on (every episode restarts from a first-row model of `amp`) |
 | Tolerances | 2, 5, 10 % |
-| Origin of the continuation | hand-off (episode 0); [other origins: ...] |
+| Origin of the continuation | hand-off (episode 0); 10, 20 and 30|
  
 ---
  
 ## 5. Metrics
  
-At each lead (episode after hand-off) the error is computed against the **noise-free** reference, pooled over the 30 realizations and the 12 micro steps of the episode:
+At each lead (episode after hand-off) the error is computed against the **noisy test set** and the **noise-free** reference, pooled over the 30 realizations and the 12 micro steps of the episode:
  
-- **RMSE** and **Bias** = mean(prediction - reference)
+- **RMSE** and **Bias**
 - **SI** (scatter index) = RMSE / mean(|reference|)
 - **H\*(tol)** = first lead where SI exceeds the tolerance; a value marked `>=` is *censored* (the SI never exceeded the tolerance before the end of the run, so H\* is only a lower bound)
-The full definitions are in the evaluation protocol of the paper ([Section X.Y]).
+The full definitions are in the evaluation protocol of the paper (Section 4.2).
  
 ---
+
+## 6. Contact
  
-## 6. Where to find each result of the paper
- 
-> Fill in the file or notebook cell for each item.
- 
-| Paper item | Content | Location |
-|---|---|---|
-| Fig. [ ] | SI vs lead for M1-M3 | [path / notebook cell] |
-| Fig. [ ] | Error propagation along the chain (`A`, `amp`, `phi_rms`) | [path / notebook cell] |
-| Fig. [ ] | Predicted vs reference `phi_rms` trajectories | [path / notebook cell] |
-| Fig. [ ] | Macro surrogate and bridge | [path / notebook cell] |
-| Fig. [ ] | Relative bias vs SI | [path / notebook cell] |
-| Table [ ] | Useful horizon H\* | [path / notebook cell] |
-| Table [ ] | Bias and SI at the last lead | [path / notebook cell] |
-| Table [ ] | Training and inference cost | [path / notebook cell] |
-| Fig. [ ] | Diagram of the surrogate chain | `[paper_diagrams/...]` |
- 
----
- 
-## 7. Reproducibility notes
- 
-- Models are saved with `joblib`; load them with the **same scikit-learn version** as the one in `requirements.txt`.
-- The evaluation is deterministic given the saved models and data. Re-running the notebook gave identical metrics and figures in our checks.
-- Computation times in the paper were measured on [CPU, RAM, OS]. Inference for the linear surrogates takes under a millisecond per scenario (amortised over a batch of 30); training the linear SVR micro model took about [1470] s for the 70 % fraction.
-- Large files: [state whether they are stored with Git LFS or on an external archive, with a link / DOI].
----
- 
-## 8. Citation
- 
-```bibtex
-@article{[key],
-  title   = {[Paper title]},
-  author  = {[Authors]},
-  journal = {[Journal]},
-  year    = {[Year]},
-  doi     = {[DOI]}
-}
-```
- 
-If you use the data or code, please cite the paper. [Optional: archived version of this repository, Zenodo DOI.]
- 
-## 9. License
- 
-[License name, e.g. MIT for the code and CC-BY 4.0 for the data]. See `LICENSE`.
- 
-## 10. Contact
- 
-[Name], [email], [affiliation]. Questions and issues are welcome through the GitHub issue tracker.
+Meriem Khedir, m_khedir@esi.dz / meriem.khedir@univ-ubs.fr
+
+Questions and issues are welcome through the GitHub issue tracker.
  
 
-- FEniCS or FEniCSx for numerical FEM simulations
-- Python
-- Scientific computing and machine-learning libraries
-
-Install the dependencies described in each folder before running the corresponding code.
-
-## Usage
-
-Clone the repository:
-
-```bash
-git clone https://github.com/meriem-khe/PhD-Surrogate-based-pipeline-for-two-scale-system-simulation-with-propagating-error-analysis.git
-cd PhD-Surrogate-based-pipeline-for-two-scale-system-simulation-with-propagating-error-analysis
-```
 
 
