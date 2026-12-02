@@ -1,0 +1,26 @@
+{
+  "Persistence": {
+    "n_training_pairs": 2160,
+    "training_time_seconds": 3.500026650726795e-06,
+    "a": null,
+    "b": null,
+    "model_path": "macro_results\\trained_models\\persistence.joblib"
+  },
+  "Linear Regression": {
+    "n_training_pairs": 2160,
+    "training_time_seconds": 0.1075010999920778,
+    "a": 0.9913157812662281,
+    "b": 0.0017643722785231075,
+    "model_path": "macro_results\\trained_models\\linear_regression.joblib"
+  },
+  "SVR": {
+    "n_training_pairs": 2160,
+    "training_time_seconds": 1.9095236000139266,
+    "a": 0.9911151721697824,
+    "b": 0.001971504773104704,
+    "model_path": "macro_results\\trained_models\\svr_linear.joblib",
+    "kernel": "linear",
+    "C": 10.0,
+    "epsilon_scaled": 0.001
+  }
+}

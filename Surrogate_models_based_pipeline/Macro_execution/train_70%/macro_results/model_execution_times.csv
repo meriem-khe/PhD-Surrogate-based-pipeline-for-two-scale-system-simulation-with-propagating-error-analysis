@@ -1,0 +1,4 @@
+model,training_time_s
+Persistence,2.300017513334751e-06
+Linear Regression,0.1034481999813579
+SVR,3.802632300008554

@@ -1,0 +1,82 @@
+train_fraction,micro_model,mode,reanchor,tolerance,H_star_episodes,censored
+30,Linear Regression,fully-connected,True,0.02,27,False
+30,Linear Regression,fully-connected,True,0.05,55,False
+30,Linear Regression,fully-connected,True,0.1,85,False
+30,Linear Regression,known-coupling-law,True,0.02,30,False
+30,Linear Regression,known-coupling-law,True,0.05,57,False
+30,Linear Regression,known-coupling-law,True,0.1,87,False
+30,Linear Regression,simulated-coupling-variable,True,0.02,103,True
+30,Linear Regression,simulated-coupling-variable,True,0.05,103,True
+30,Linear Regression,simulated-coupling-variable,True,0.1,103,True
+30,Persistence,fully-connected,True,0.02,40,False
+30,Persistence,fully-connected,True,0.05,62,False
+30,Persistence,fully-connected,True,0.1,92,False
+30,Persistence,known-coupling-law,True,0.02,40,False
+30,Persistence,known-coupling-law,True,0.05,65,False
+30,Persistence,known-coupling-law,True,0.1,94,False
+30,Persistence,simulated-coupling-variable,True,0.02,103,True
+30,Persistence,simulated-coupling-variable,True,0.05,103,True
+30,Persistence,simulated-coupling-variable,True,0.1,103,True
+30,SVR (linear),fully-connected,True,0.02,27,False
+30,SVR (linear),fully-connected,True,0.05,55,False
+30,SVR (linear),fully-connected,True,0.1,85,False
+30,SVR (linear),known-coupling-law,True,0.02,30,False
+30,SVR (linear),known-coupling-law,True,0.05,57,False
+30,SVR (linear),known-coupling-law,True,0.1,87,False
+30,SVR (linear),simulated-coupling-variable,True,0.02,103,True
+30,SVR (linear),simulated-coupling-variable,True,0.05,103,True
+30,SVR (linear),simulated-coupling-variable,True,0.1,103,True
+50,Linear Regression,fully-connected,True,0.02,33,False
+50,Linear Regression,fully-connected,True,0.05,71,False
+50,Linear Regression,fully-connected,True,0.1,74,True
+50,Linear Regression,known-coupling-law,True,0.02,38,False
+50,Linear Regression,known-coupling-law,True,0.05,74,True
+50,Linear Regression,known-coupling-law,True,0.1,74,True
+50,Linear Regression,simulated-coupling-variable,True,0.02,74,True
+50,Linear Regression,simulated-coupling-variable,True,0.05,74,True
+50,Linear Regression,simulated-coupling-variable,True,0.1,74,True
+50,Persistence,fully-connected,True,0.02,51,False
+50,Persistence,fully-connected,True,0.05,74,True
+50,Persistence,fully-connected,True,0.1,74,True
+50,Persistence,known-coupling-law,True,0.02,53,False
+50,Persistence,known-coupling-law,True,0.05,74,True
+50,Persistence,known-coupling-law,True,0.1,74,True
+50,Persistence,simulated-coupling-variable,True,0.02,74,True
+50,Persistence,simulated-coupling-variable,True,0.05,74,True
+50,Persistence,simulated-coupling-variable,True,0.1,74,True
+50,SVR (linear),fully-connected,True,0.02,33,False
+50,SVR (linear),fully-connected,True,0.05,71,False
+50,SVR (linear),fully-connected,True,0.1,74,True
+50,SVR (linear),known-coupling-law,True,0.02,38,False
+50,SVR (linear),known-coupling-law,True,0.05,74,True
+50,SVR (linear),known-coupling-law,True,0.1,74,True
+50,SVR (linear),simulated-coupling-variable,True,0.02,74,True
+50,SVR (linear),simulated-coupling-variable,True,0.05,74,True
+50,SVR (linear),simulated-coupling-variable,True,0.1,74,True
+70,Linear Regression,fully-connected,True,0.02,36,False
+70,Linear Regression,fully-connected,True,0.05,45,True
+70,Linear Regression,fully-connected,True,0.1,45,True
+70,Linear Regression,known-coupling-law,True,0.02,37,False
+70,Linear Regression,known-coupling-law,True,0.05,45,True
+70,Linear Regression,known-coupling-law,True,0.1,45,True
+70,Linear Regression,simulated-coupling-variable,True,0.02,45,True
+70,Linear Regression,simulated-coupling-variable,True,0.05,45,True
+70,Linear Regression,simulated-coupling-variable,True,0.1,45,True
+70,Persistence,fully-connected,True,0.02,45,True
+70,Persistence,fully-connected,True,0.05,45,True
+70,Persistence,fully-connected,True,0.1,45,True
+70,Persistence,known-coupling-law,True,0.02,45,True
+70,Persistence,known-coupling-law,True,0.05,45,True
+70,Persistence,known-coupling-law,True,0.1,45,True
+70,Persistence,simulated-coupling-variable,True,0.02,45,True
+70,Persistence,simulated-coupling-variable,True,0.05,45,True
+70,Persistence,simulated-coupling-variable,True,0.1,45,True
+70,SVR (linear),fully-connected,True,0.02,36,False
+70,SVR (linear),fully-connected,True,0.05,45,True
+70,SVR (linear),fully-connected,True,0.1,45,True
+70,SVR (linear),known-coupling-law,True,0.02,37,False
+70,SVR (linear),known-coupling-law,True,0.05,45,True
+70,SVR (linear),known-coupling-law,True,0.1,45,True
+70,SVR (linear),simulated-coupling-variable,True,0.02,45,True
+70,SVR (linear),simulated-coupling-variable,True,0.05,45,True
+70,SVR (linear),simulated-coupling-variable,True,0.1,45,True
